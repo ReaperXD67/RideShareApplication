@@ -1,4 +1,8 @@
-# RideShare Application
+<div align="center">
+
+![RideShare Application — animated project overview](./docs/assets/readme/rideshareapplication-hero.svg)
+
+</div>
 
 [![Java](https://img.shields.io/badge/Java-17+-ed8b00?logo=openjdk&logoColor=white)](./pom.xml)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6db33f?logo=springboot&logoColor=white)](./src)
